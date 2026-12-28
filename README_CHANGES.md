@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Added designgoal info (7552fa1)
 - Initial checkin (3ca1a7d)
 - Initial commit (1d3adb7)
